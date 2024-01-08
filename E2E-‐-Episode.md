@@ -27,7 +27,7 @@ Na het uitvoeren van de PUT-call zijn de afleveringen nog steeds niet omgewissel
 
 Ook in de GUI blijkt het niet mogelijk te zijn om de afleveringen om te wisselen:
 
-https://github.com/npo-poms/functional-tests/assets/30461412/cb212fab-e30b-4a63-883e-b32cdb844c0d
+[Omwisselen afleveringen in GUI](https://github.com/npo-poms/functional-tests/assets/30461412/cb212fab-e30b-4a63-883e-b32cdb844c0d)
 
 Deze stappen zijn tijdelijk verwijderd:
 - Switch episode 1 and 2 in backend
