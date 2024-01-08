@@ -2,7 +2,11 @@ Hier staat het originele script: http://localhost:9090/NpoPoms.TestScripts.E2E_o
 
 ### Foutomschrijving
 
-Afleveringen omwisselen en verwijderen in backend werken niet
+Deze stappen falen:
+- Aanmaken program 1 in backend
+- Omwisselen afleveringen
+- Verwijderen afleveringen van seizoen in backend
+- Verwijderen afleveringen en seizoen in backend
 
 ### Aanmaken program 1 in backend
 
