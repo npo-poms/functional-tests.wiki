@@ -1,3 +1,9 @@
+### Error-omschrijving
+
+Knop `segment toevoegen met speler` wordt niet meer getoond in beide omgevingen
+
+### Stappen
+
 - Open https://poms-acc.omroep.nl/#/edit/WO_VPRO_043878 (acceptatie-omgeving) of [https://poms-test.omroep.nl/#/edit/WO_VPRO_043878](https://poms-acc.omroep.nl/#/edit/WO_VPRO_043878) (testomgeving)
 
 - Foutmelding verschijnt
