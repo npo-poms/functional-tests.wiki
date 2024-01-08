@@ -1,0 +1,1 @@
+In deze wiki staat beschreven welke scripts niet meer werken.
