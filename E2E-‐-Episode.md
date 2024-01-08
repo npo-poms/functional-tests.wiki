@@ -1,4 +1,8 @@
-Hier staat het originele scripts: http://localhost:9090/NpoPoms.TestScripts.E2E_original.Episode
+Hier staat het originele script: http://localhost:9090/NpoPoms.TestScripts.E2E_original.Episode
+
+### Foutomschrijving
+
+Afleveringen omwisselen en verwijderen in backend werken niet
 
 ### Aanmaken program 1 in backend
 
