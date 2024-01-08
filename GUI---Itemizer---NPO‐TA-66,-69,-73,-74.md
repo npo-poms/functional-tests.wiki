@@ -1,7 +1,3 @@
-# Itemizer
-
-## NPO-TA 66, 69, 73, 74
-
 - Open https://poms-acc.omroep.nl/#/edit/WO_VPRO_043878 (acceptatie-omgeving) of [https://poms-test.omroep.nl/#/edit/WO_VPRO_043878](https://poms-acc.omroep.nl/#/edit/WO_VPRO_043878) (testomgeving)
 
 - Foutmelding verschijnt
