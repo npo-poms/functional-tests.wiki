@@ -1,4 +1,4 @@
-De platformen in de backend en de gui worden niet gesynchroniseerd. Daarom staat dit script tijdelijk uit.
+De platformen worden niet gesynchroniseerd tussen de backend en de gui. Daarom staat dit script tijdelijk uit.
 
 GUI
 
