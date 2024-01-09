@@ -1,3 +1,5 @@
+Deze API-scripts worden tijdelijk overgeslagen.
+
 ## Api.Frontend.Media.GetMediaMidRelated.Properties
 
 Object met mid 'AUTO_TOPPOPGOLDENYEARSFUNK' heeft geen relaties meer.
