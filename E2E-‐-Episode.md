@@ -1,7 +1,5 @@
 Hier staat het originele script: http://localhost:9090/NpoPoms.TestScripts.E2E_original.Episode
 
-### Foutomschrijving
-
 Deze stappen falen:
 - Aanmaken program 1 in backend
 - Omwisselen afleveringen in backend
