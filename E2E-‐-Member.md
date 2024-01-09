@@ -17,9 +17,19 @@ Deze stappen zijn tijdelijk verwijderd:
 ### Verwijderen onderdeel (member) van clip in backend
 
 Na het uitvoeren van de delete-call zijn de onderdelen (members) nog steeds niet verwijderd van de clip.
-('Remove members (onderdelen) from clip in backend' is tijdelijk vervangen door 'Remove members (onderdelen) from clip in gui')
+
+Remove members (onderdelen) from clip in backend
+
+is tijdelijk vervangen door
+
+Remove members (onderdelen) from clip in gui
 
 ### Verwijderen onderdelen (members) in backend
 
 Na het uitvoeren van de delete-call zijn de onderdelen (members) nog steeds niet verwijderd.
-('Delete members (onderdelen) in backend' is tijdelijk vervangen door 'Delete members (onderdelen) in gui')
+
+Delete members (onderdelen) in backend
+
+is tijdelijk vervangen door
+
+Delete members (onderdelen) in gui
