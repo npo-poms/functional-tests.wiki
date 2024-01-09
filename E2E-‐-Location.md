@@ -5,12 +5,14 @@ Deze stap faalt:
 
 ### Verwijderen bron (location) van clip in backend
 
-Na het uitvoeren van de delete-call is de bron (location) nog steeds niet verwijderd.
+Na het uitvoeren van de DELETE-call is de bron (location) nog steeds niet verwijderd.
+
+Deze stappen
 
 - Remove location (bron) from clip in backend
 - Check location (bron) is removed from clip in gui
 
-is tijdelijk vervangen door
+zijn tijdelijk vervangen door
 
 - Remove location (bron) from clip in gui
 - Check location (bron) is removed from clip in backend
