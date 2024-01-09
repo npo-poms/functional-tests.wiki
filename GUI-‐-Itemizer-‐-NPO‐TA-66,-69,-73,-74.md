@@ -1,5 +1,3 @@
-### Error-omschrijving
-
 Knop `segment toevoegen met speler` wordt niet meer getoond in beide omgevingen
 
 ### Stappen
