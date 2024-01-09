@@ -16,7 +16,7 @@ Deze stappen zijn tijdelijk verwijderd:
 
 ### Verwijderen onderdeel (member) van clip in backend
 
-Na het uitvoeren van de delete-call zijn de onderdelen (members) nog steeds niet verwijderd van de clip.
+Na het uitvoeren van de DELETE-call zijn de onderdelen (members) nog steeds niet verwijderd van de clip.
 
 Deze stap
 
@@ -28,7 +28,7 @@ is tijdelijk vervangen door
 
 ### Verwijderen onderdelen (members) in backend
 
-Na het uitvoeren van de delete-call zijn de onderdelen (members) nog steeds niet verwijderd.
+Na het uitvoeren van de DELETE-call zijn de onderdelen (members) nog steeds niet verwijderd.
 
 Deze stap
 
