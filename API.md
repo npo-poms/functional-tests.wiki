@@ -11,7 +11,7 @@ GET media?sort=desc&offset=0&max=2 wordt oplopend gesorteerd
 
 ## Api.Frontend.Schedule.GetScheduleAncestorAncestor.Default + Max
 
-044411213 heeft geen ancestors meer.
+Object met mid 044411213 heeft geen ancestors meer.
 
 ## Api.Frontend.Schedule.GetScheduleBroadcasterBroadcasterNow.Default
 
