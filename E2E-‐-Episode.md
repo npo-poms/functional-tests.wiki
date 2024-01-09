@@ -36,6 +36,8 @@ Deze stappen zijn tijdelijk verwijderd:
 
 Na het uitvoeren van de DELETE-call zijn de afleveringen (episodes) nog steeds niet verwijderd van het seizoen.
 
+Deze stap
+
 - Remove episodes from season in backend
 
 is tijdelijk vervangen door
@@ -45,6 +47,8 @@ is tijdelijk vervangen door
 ### Verwijderen afleveringen en seizoen in backend
 
 Na het uitvoeren van de delete-call zijn de afleveringen en seizoen nog steeds niet verwijderd.
+
+Deze stap
 
 - Delete episodes and season in backend
 
