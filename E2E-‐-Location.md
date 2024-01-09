@@ -1,7 +1,5 @@
 Hier staat het originele script: http://localhost:9090/NpoPoms.TestScripts.E2E_original.Location
 
-### Foutomschrijving
-
 Deze stap faalt:
 - Verwijderen bron (location) van clip in backend
 
