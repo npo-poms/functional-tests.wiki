@@ -6,7 +6,7 @@ Deze stappen falen:
 
 ### Verwijderen segment van clip in backend
 
-Na het uitvoeren van de delete-call is de bron (location) nog steeds niet verwijderd.
+Na het uitvoeren van de DELETE-call is de bron (location) nog steeds niet verwijderd.
 
 Deze stappen zijn tijdelijk verwijderd:
 - Remove segment from clip in backend
@@ -17,11 +17,13 @@ De stappen zijn niet tijdelijk vervangen, omdat het segment niet te verwijderen 
 
 ### Verwijderen bron (location)segment
 
-Na het uitvoeren van de delete-call is het segment nog steeds niet verwijderd.
+Na het uitvoeren van de DELETE-call is het segment nog steeds niet verwijderd.
+
+Deze stappen
 
 - Delete segment in gui
 - Delete clip in backend
 
-is tijdelijk vervangen door
+zijn tijdelijk vervangen door
 
 - Delete segment and clip in gui
