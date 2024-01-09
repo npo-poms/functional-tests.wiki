@@ -1,5 +1,7 @@
 Hier staat het originele script: http://localhost:9090/NpoPoms.TestScripts.E2E_original.Member
 
+### Foutomschrijving
+
 Deze stappen falen:
 - Omwisselen onderdelen (members) in backend
 - Verwijderen onderdeel (member) van clip in backend
