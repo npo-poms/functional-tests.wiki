@@ -9,6 +9,8 @@ Na het uitvoeren van de delete-call is de bron (location) nog steeds niet verwij
 
 - Remove location (bron) from clip in backend
 - Check location (bron) is removed from clip in gui
-tijdelijk vervangen door
+
+is tijdelijk vervangen door
+
 - Remove location (bron) from clip in gui
 - Check location (bron) is removed from clip in backend
