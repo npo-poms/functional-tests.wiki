@@ -34,10 +34,20 @@ Deze stappen zijn tijdelijk verwijderd:
 
 ### Verwijderen afleveringen van seizoen in backend
 
-Na het uitvoeren van de delete-call zijn de afleveringen (episodes) nog steeds niet verwijderd van het seizoen.
-('Remove episodes from season in backend' is tijdelijk vervangen door 'Remove episodes from season in gui')
+Na het uitvoeren van de DELETE-call zijn de afleveringen (episodes) nog steeds niet verwijderd van het seizoen.
+
+- Remove episodes from season in backend
+
+is tijdelijk vervangen door
+
+- Remove episodes from season in gui
 
 ### Verwijderen afleveringen en seizoen in backend
 
 Na het uitvoeren van de delete-call zijn de afleveringen en seizoen nog steeds niet verwijderd.
-('Delete episodes and season in backend' is tijdelijk vervangen door 'Delete episodes and season in gui')
+
+- Delete episodes and season in backend
+
+is tijdelijk vervangen door
+
+- Delete episodes and season in gui
