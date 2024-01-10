@@ -4,6 +4,6 @@ Deze 2 scripts worden in zijn geheel overgeslagen, omdat 'switch to next tab' fa
 
 Dit zou kunnen komen, doordat een oude versie van Firefox op Jenkins staat.
 
-![NPO-TA 78 Firefoxx versie](https://github.com/npo-poms/functional-tests/assets/30461412/127edd4a-0e93-4e6a-8882-4f6d967472dd)
+![NPO-TA 78 Firefox versie](https://github.com/npo-poms/functional-tests/assets/30461412/127edd4a-0e93-4e6a-8882-4f6d967472dd)
 
 Lokaal falen deze 2 scripts niet.
