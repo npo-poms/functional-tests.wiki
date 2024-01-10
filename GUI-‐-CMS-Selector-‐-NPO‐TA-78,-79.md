@@ -1,4 +1,4 @@
-Deze 2 scripts worden in zijn geheel overgeslagen, omdat Jenkins 'switch to next tab' niet kan verwerken.
+Deze 2 scripts worden in zijn geheel overgeslagen, omdat 'switch to next tab' faalt in Jenkins.
 
-Lokaal werken deze 2 scripts wel.
+Lokaal falen deze 2 scripts niet.
  
