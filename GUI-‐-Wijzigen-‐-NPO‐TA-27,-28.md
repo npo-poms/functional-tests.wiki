@@ -6,4 +6,4 @@ Dit zou kunnen komen, doordat een oude versie van Firefox op Jenkins staat.
 
 ![NPO-TA 27 Firefox versie](https://github.com/npo-poms/functional-tests/assets/30461412/0345ad2f-734c-40b6-b3a7-cf53f91090a4)
 
-Lokaal falen deze 2 scripts niet, incl. het overgeslagen deel.
+Lokaal falen deze 2 scripts niet, incl. het overgeslagen deel. Lokaal staat de nieuwste versie van Firefox.
